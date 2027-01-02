@@ -10,9 +10,9 @@ public:
                     ans = maxi;
                     maxi = x-'0';
                 }
-                else if((x-'0')<maxi)
+                else if((x-'0')<maxi && ans < (x-'0')) 
                 {
-                    ans = max(ans,x-'0');
+                    ans = x-'0';
                 }
             }
         }
